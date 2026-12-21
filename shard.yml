@@ -1,0 +1,10 @@
+name: ara3236
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stonework Batch Estimator — estimates yield, losses and material per finished piece in a stonework batch (ARA 3236, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3236:
+    main: src/main.cr
