@@ -1,0 +1,33 @@
+{
+ "n": 3236,
+ "name": "Stonework Batch Estimator",
+ "function": "estimates yield, losses and material per finished piece in a stonework batch",
+ "palette": "#94a3b8",
+ "layout": "dial",
+ "port": 32360,
+ "defaults": [
+  10.0,
+  0.6,
+  14.0,
+  72.0
+ ],
+ "result": [
+  5.0,
+  2.0,
+  144.0,
+  1.0
+ ],
+ "inputs": [
+  "Material in batch (blocks)",
+  "Finished pieces per unit",
+  "Loss rate (%)",
+  "Price per unit of granite block"
+ ],
+ "outputs": [
+  "Finished pieces",
+  "Material per piece",
+  "Material cost per piece",
+  "Pieces lost to waste"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 95 L78 25 L95 38 L52 102 Z M78 25 L88 12 L104 28 L95 38\" fill=\"#94a3b8\"/></svg>"
+}
